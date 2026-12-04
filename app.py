@@ -308,18 +308,19 @@ div[data-testid="stForm"] {
     box-shadow: 0 4px 14px rgba(20, 43, 74, 0.10);
 }
 
-.sp-topbar-title {
-    color: #FFFFFF;
+[data-testid="stAppViewContainer"] .sp-topbar-title {
+    color: #FFFFFF !important;
     font-size: 1.55rem;
     font-weight: 700;
     margin: 0;
     line-height: 1.25;
 }
 
-.sp-topbar-sub {
-    color: #CBD5E1;
+[data-testid="stAppViewContainer"] .sp-topbar-sub {
+    color: #E2E8F0 !important;
     font-size: 0.92rem;
     margin: 0.3rem 0 0 0;
+
 }
 
 .sp-topbar-meta {
